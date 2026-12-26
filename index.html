@@ -12,20 +12,20 @@
 <link rel="icon" href="logo-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700&family=Pixelify+Sans:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--ouro:#ffd15c;--escuro:#1b1230;--pedra:#2c2145;--claro:#fff6df;--verde:#7dff9a}
 *{box-sizing:border-box;margin:0}
 html{background:var(--escuro)}
-body{min-height:100svh;color:var(--claro);font-family:"Pixelify Sans",ui-rounded,"Trebuchet MS",sans-serif;font-weight:500;display:flex;justify-content:center;overflow-x:hidden}
+body{min-height:100svh;color:var(--claro);font-family:"Trebuchet MS","Nunito",system-ui,sans-serif;font-weight:500;display:flex;justify-content:center;overflow-x:hidden}
 .fundo,.fundo video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}
 .fundo{z-index:-1;background:url(fundo.jpg) center/cover}
 .fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b123022,#1b123055 38%,#1b1230b5)}
 main{width:100%;max-width:460px;padding:max(38px,env(safe-area-inset-top)) 18px 34px;display:flex;flex-direction:column;gap:14px}
 header{text-align:center;margin-bottom:8px}
 .brasao{width:168px;height:168px;image-rendering:pixelated;filter:drop-shadow(0 6px 0 #0007) drop-shadow(0 0 22px #ffb84a88);animation:boia 4s ease-in-out infinite}
-h1{font-size:clamp(38px,11.5vw,54px);line-height:1;margin-top:10px;color:var(--ouro);text-shadow:0 4px 0 #6b4310,0 7px 0 #000a}
-header p{margin-top:10px;font-size:18px;text-shadow:0 2px 0 #000}
+h1{font-family:"Pixelify Sans","Trebuchet MS",sans-serif;font-size:clamp(32px,10.2vw,48px);line-height:1;margin-top:10px;color:var(--ouro);text-shadow:0 4px 0 #6b4310,0 7px 0 #000a}
+header p{margin-top:10px;font-size:17px;text-shadow:0 2px 0 #000}
 .vivo{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:7px 14px;background:#0009;border:2px solid #ffffff2e;font-size:16px}
 .vivo i{width:11px;height:11px;background:var(--verde);box-shadow:0 0 12px var(--verde);animation:pisca 1.6s steps(2) infinite}
 .vivo[hidden]{display:none}
