@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HorizonteCraft</title>
+<meta name="description" content="MMORPG medieval brasileiro dentro do Minecraft. Grátis no PC e no celular.">
+<meta name="theme-color" content="#1b1230">
+<meta property="og:title" content="HorizonteCraft">
+<meta property="og:description" content="MMORPG medieval brasileiro dentro do Minecraft. Grátis no PC e no celular.">
+<meta property="og:image" content="https://horizontecraft.github.io/fundo.jpg">
+<link rel="icon" href="logo-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ouro:#ffd15c;--escuro:#1b1230;--pedra:#2c2145;--claro:#fff6df;--verde:#7dff9a}
+*{box-sizing:border-box;margin:0}
+html{background:var(--escuro)}
+body{min-height:100svh;color:var(--claro);font-family:"Pixelify Sans",ui-rounded,"Trebuchet MS",sans-serif;font-weight:500;display:flex;justify-content:center;overflow-x:hidden}
+.fundo,.fundo video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}
+.fundo{z-index:-1;background:url(fundo.jpg) center/cover}
+.fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b123022,#1b123055 38%,#1b1230b5)}
+main{width:100%;max-width:460px;padding:max(38px,env(safe-area-inset-top)) 18px 34px;display:flex;flex-direction:column;gap:14px}
+header{text-align:center;margin-bottom:8px}
+.brasao{width:168px;height:168px;image-rendering:pixelated;filter:drop-shadow(0 6px 0 #0007) drop-shadow(0 0 22px #ffb84a88);animation:boia 4s ease-in-out infinite}
+h1{font-size:clamp(38px,11.5vw,54px);line-height:1;margin-top:10px;color:var(--ouro);text-shadow:0 4px 0 #6b4310,0 7px 0 #000a}
+header p{margin-top:10px;font-size:18px;text-shadow:0 2px 0 #000}
+.vivo{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:7px 14px;background:#0009;border:2px solid #ffffff2e;font-size:16px}
+.vivo i{width:11px;height:11px;background:var(--verde);box-shadow:0 0 12px var(--verde);animation:pisca 1.6s steps(2) infinite}
+.vivo[hidden]{display:none}
+.b{display:grid;grid-template-columns:58px 1fr auto;align-items:center;gap:14px;width:100%;padding:10px 14px 10px 10px;color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer;background:var(--pedra);border:3px solid #000;box-shadow:inset 3px 3px 0 #ffffff2b,inset -3px -3px 0 #0007,0 6px 0 #0008;transition:transform .12s,background .12s;-webkit-tap-highlight-color:transparent}
+.b img{width:58px;height:58px;display:block;border:2px solid #000}
+.b b{display:block;font-size:20px;font-weight:700;line-height:1.15}
+.b small{display:block;margin-top:3px;font-size:14.5px;opacity:.82;overflow-wrap:anywhere}
+.b>span:last-child{font-size:14px;color:var(--ouro)}
+.b:hover{background:#3b2d5c;transform:translateY(-2px)}
+.b:active{transform:translateY(4px)}
+.b:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+.p{background:#c98a1b;color:#201000;box-shadow:inset 3px 3px 0 #ffe9a5,inset -3px -3px 0 #7a4b06,0 6px 0 #0008,0 0 34px #ffb84a66}
+.p:hover{background:#e09d27}
+.p b{font-size:23px}.p small{opacity:.95}.p>span:last-child{color:#201000}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px;text-align:center}
+li{background:#0008;border:2px solid #ffffff22;padding:9px 2px;font-size:13.5px}
+li b{display:block;font-size:24px;color:var(--ouro)}
+footer{text-align:center;font-size:13px;opacity:.75;margin-top:6px;line-height:1.5}
+@keyframes boia{50%{transform:translateY(-7px)}}
+@keyframes pisca{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fundo video{display:none}}
+</style>
+</head>
+<body>
+<div class="fundo"><video src="fundo.mp4" poster="fundo.jpg" autoplay muted loop playsinline aria-hidden="true"></video></div>
+<main>
+  <header>
+    <img class="brasao" src="logo.png" alt="">
+    <h1>HorizonteCraft</h1>
+    <p>MMORPG medieval brasileiro no Minecraft</p>
+    <div class="vivo" id="vivo" hidden><i></i><span></span></div>
+  </header>
+
+  <a class="b p" href="https://discord.gg/vN36fZZmHU" target="_blank" rel="noopener"><img src="espada.png" alt=""><span><b>Entrar no Discord</b><small>Novidades, eventos e ajuda da equipe</small></span><span>ABRIR</span></a>
+  <button class="b" data-copia="lotion-stars.tun.ply.gg"><img src="picareta.png" alt=""><span><b>Jogar no PC (Java)</b><small>lotion-stars.tun.ply.gg</small></span><span>COPIAR</span></button>
+  <button class="b" id="bedrock" data-copia="lotion-knox.tun.ply.gg"><img src="lanterna.png" alt=""><span><b>Jogar no celular (Bedrock)</b><small>lotion-knox.tun.ply.gg<br>Porta 19132</small></span><span>COPIAR</span></button>
+  <a class="b" href="https://discord.gg/vN36fZZmHU" target="_blank" rel="noopener"><img src="chave.png" alt=""><span><b>Loja do Horizonte</b><small>VIP, chaves e itens, pelo Discord com Pix</small></span><span>ABRIR</span></a>
+
+  <ul><li><b>50</b>raças</li><li><b>50</b>classes</li><li><b>100</b>andares</li><li><b>12</b>pets</li></ul>
+  <footer>Grátis para jogar. Não é preciso ter conta original no Java.<br>Servidor de fãs, sem ligação com a Mojang ou a Microsoft.</footer>
+</main>
+<script>
+document.querySelectorAll('[data-copia]').forEach(b => b.onclick = async () => {
+  const t = b.dataset.copia, s = b.lastElementChild;
+  try { await navigator.clipboard.writeText(t); }
+  catch { const i = document.createElement('textarea'); i.value = t; document.body.append(i); i.select(); document.execCommand('copy'); i.remove(); }
+  s.textContent = 'COPIADO!'; clearTimeout(b.t); b.t = setTimeout(() => s.textContent = 'COPIAR', 1800);
+});
+// Mostra quantos estão jogando; se a consulta falhar, o aviso só não aparece.
+fetch('https://api.mcsrvstat.us/3/lotion-stars.tun.ply.gg').then(r => r.json()).then(d => {
+  if (!d.online) return;
+  const n = d.players?.online ?? 0, v = document.getElementById('vivo');
+  v.lastElementChild.textContent = n > 1 ? n + ' jogando agora' : n === 1 ? '1 jogando agora' : 'Servidor online';
+  v.hidden = false;
+}).catch(() => {});
+</script>
+</body>
+</html>
