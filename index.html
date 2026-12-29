@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#1b1230">
 <meta property="og:title" content="HorizonteCraft">
 <meta property="og:description" content="MMORPG medieval brasileiro dentro do Minecraft. Grátis no PC e no celular.">
-<meta property="og:image" content="https://horizontecraft.github.io/fundo.jpg">
+<meta property="og:image" content="https://horizontecraft.github.io/fundo-deitado.jpg">
 <link rel="icon" href="logo-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,8 +19,9 @@
 html{background:var(--escuro)}
 body{min-height:100svh;color:var(--claro);font-family:"Trebuchet MS","Nunito",system-ui,sans-serif;font-weight:500;display:flex;justify-content:center;overflow-x:hidden}
 .fundo,.fundo video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}
-.fundo{z-index:-1;background:url(fundo.jpg) center/cover}
-.fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b123022,#1b123055 38%,#1b1230b5)}
+.fundo{z-index:-1;background:url(fundo-deitado.jpg) center/cover}
+@media (max-aspect-ratio:1/1){.fundo{background-image:url(fundo-pe.jpg)}}
+.fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b123018,#1b123030 45%,#1b123080)}
 main{width:100%;max-width:460px;padding:max(38px,env(safe-area-inset-top)) 18px 34px;display:flex;flex-direction:column;gap:14px}
 header{text-align:center;margin-bottom:8px}
 .brasao{width:168px;height:168px;image-rendering:pixelated;filter:drop-shadow(0 6px 0 #0007) drop-shadow(0 0 22px #ffb84a88);animation:boia 4s ease-in-out infinite}
@@ -50,7 +51,7 @@ footer{text-align:center;font-size:13px;opacity:.75;margin-top:6px;line-height:1
 </style>
 </head>
 <body>
-<div class="fundo"><video src="fundo.mp4" poster="fundo.jpg" autoplay muted loop playsinline aria-hidden="true"></video></div>
+<div class="fundo"><video autoplay muted loop playsinline aria-hidden="true"><source src="fundo-pe.mp4" media="(max-aspect-ratio:1/1)" type="video/mp4"><source src="fundo-deitado.mp4" type="video/mp4"></video></div>
 <main>
   <header>
     <img class="brasao" src="logo.png" alt="">
